@@ -1,0 +1,37 @@
+
+
+Template driven Form
+<h2>Create product</h2>
+<div class="product-form">
+  <input type="text" placeholder="Product Id" [(ngModel)]="productsProperties.productId" />
+  <input type="text" placeholder="Title" [(ngModel)]="productsProperties.title" />
+  <input type="text" placeholder="Brand" [(ngModel)]="productsProperties.brand" />
+  <input type="text" placeholder="Manufacturer" [(ngModel)]="productsProperties.manufacturer" />
+  <input type="number" placeholder="Price" [(ngModel)]="productsProperties.price" />
+</div>
+<button type="button" (click)="saveProduct()">Save</button>
+
+<h2>Product List</h2>
+
+<table border="10">
+  <thead>
+    <tr>
+      <th>Product Id</th>
+      <th>Title</th>
+      <th>Brand</th>
+      <th>Manufacturer</th>
+      <th>Price</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let p of productsx">
+      <td>{{ p.productId }}</td>
+      <td>{{ p.title }}</td>
+      <td>{{ p.brand }}</td>
+      <td>{{ p.manufacturer }}</td>
+      <td>{{ p.price }}</td>
+    </tr>
+  </tbody>
+</table>
+
+

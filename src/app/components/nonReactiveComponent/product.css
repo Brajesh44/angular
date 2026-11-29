@@ -1,0 +1,10 @@
+.product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inputs-row {
+  display: flex;
+  gap: 8px;
+}

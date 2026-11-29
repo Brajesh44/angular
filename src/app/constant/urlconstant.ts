@@ -1,0 +1,1 @@
+export const PRODUCT_URL="/api/v1/product"
